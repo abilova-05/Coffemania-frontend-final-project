@@ -1,0 +1,126 @@
+{
+  "categories": [
+    { "id": "marmaric", "name": "Coffeemania Next Marmaris" },
+    { "id": "bostanli", "name": "Coffeemania Next Bostanlı" },
+    { "id": "bayrakli", "name": "Coffeemania Next Bayraklı" },
+    { "id": "hatay", "name": "Coffeemania Next Hatay" },
+    { "id": "tarabya", "name": "Coffeemania Next Tarabya" },
+    { "id": "ankara", "name": "Coffeemania Next Ankara" },
+    { "id": "bursa", "name": "Coffeemania Next Bursa" },
+    { "id": "eskisehir", "name": "Coffeemania Next Eskişehir" },
+    { "id": "metrogarden", "name": "Coffeemania Next Metrogarden" },
+    { "id": "diyarbakir", "name": "Coffeemania Next Diyarbakır" },
+    { "id": "gebze", "name": "Coffeemania Next Gebze" },
+    { "id": "kocaeli", "name": "Coffeemania Next Kocaeli" }
+  ],
+  "locations": {
+    "marmaric": {
+      "id": "marmaric",
+      "name": "Coffeemania Next Marmaris",
+      "address": "Tepe Mah. Barbaros Cad. No:271/A, Marmaris",
+      "postalCode": "48700",
+      "email": "marmaris@coffeemania.com.tr",
+      "phone": "+90 252 412 34 56",
+      "image": "/assets/photos/location_data/mp1.webp"
+    },
+    "bostanli": {
+      "id": "bostanli",
+      "name": "Coffeemania Next Bostanlı",
+      "address": "Atatürk Cd. No:45, Bostanlı / İzmir",
+      "postalCode": "35590",
+      "email": "bostanli@coffeemania.com.tr",
+      "phone": "+90 232 366 22 11",
+      "image": "/assets/photos/location_data/mp2.webp"
+    },
+    "bayrakli": {
+      "id": "bayrakli",
+      "name": "Coffeemania Next Bayraklı",
+      "address": "Manas Bulvarı No:89, Bayraklı / İzmir",
+      "postalCode": "35540",
+      "email": "bayrakli@coffeemania.com.tr",
+      "phone": "+90 232 477 44 33",
+      "image": "/assets/photos/location_data/mp3.webp"
+    },
+    "hatay": {
+      "id": "hatay",
+      "name": "Coffeemania Next Hatay",
+      "address": "İnönü Cd. No:120, Hatay / İzmir",
+      "postalCode": "35280",
+      "email": "hatay@coffeemania.com.tr",
+      "phone": "+90 232 245 78 90",
+      "image": "/assets/photos/location_data/mp4.webp"
+    },
+    "tarabya": {
+      "id": "tarabya",
+      "name": "Coffeemania Next Tarabya",
+      "address": "Tarabya Mah. Kıyı Cd. No:7, Sarıyer / İstanbul",
+      "postalCode": "34457",
+      "email": "tarabya@coffeemania.com.tr",
+      "phone": "+90 212 345 67 89",
+      "image": "/assets/photos/location_data/mp5.webp"
+    },
+    "ankara": {
+      "id": "ankara",
+      "name": "Coffeemania Next Ankara",
+      "address": "Bahçelievler Mah. Azerbaycan Cd. No:9, Çankaya",
+      "postalCode": "06490",
+      "email": "ankara@coffeemania.com.tr",
+      "phone": "+90 312 467 89 12",
+      "image": "/assets/photos/location_data/mp6.png"
+    },
+    "bursa": {
+      "id": "bursa",
+      "name": "Coffeemania Next Bursa",
+      "address": "Cumhuriyet Cd. No:56, Osmangazi / Bursa",
+      "postalCode": "16010",
+      "email": "bursa@coffeemania.com.tr",
+      "phone": "+90 224 234 56 78",
+      "image": "/assets/photos/location_data/mp7.webp"
+    },
+    "eskisehir": {
+      "id": "eskisehir",
+      "name": "Coffeemania Next Eskişehir",
+      "address": "Porsuk Bulvarı No:12, Tepebaşı / Eskişehir",
+      "postalCode": "26020",
+      "email": "eskisehir@coffeemania.com.tr",
+      "phone": "+90 222 321 09 87",
+      "image": "/assets/photos/location_data/mp8.webp"
+    },
+    "metrogarden": {
+      "id": "metrogarden",
+      "name": "Coffeemania Next Metrogarden",
+      "address": "Metrogarden AVM, Sultanbeyli / İstanbul",
+      "postalCode": "34935",
+      "email": "metrogarden@coffeemania.com.tr",
+      "phone": "+90 216 678 90 12",
+      "image": "/assets/photos/location_data/mp9.webp"
+    },
+    "diyarbakir": {
+      "id": "diyarbakir",
+      "name": "Coffeemania Next Diyarbakır",
+      "address": "Ofis Cd. No:88, Yenişehir / Diyarbakır",
+      "postalCode": "21010",
+      "email": "diyarbakir@coffeemania.com.tr",
+      "phone": "+90 412 345 67 89",
+      "image": "/assets/photos/location_data/mp10.webp"
+    },
+    "gebze": {
+      "id": "gebze",
+      "name": "Coffeemania Next Gebze",
+      "address": "İnönü Mah. 1453 Sk. No:5, Gebze / Kocaeli",
+      "postalCode": "41400",
+      "email": "gebze@coffeemania.com.tr",
+      "phone": "+90 262 654 32 10",
+      "image": "/assets/photos/location_data/mp11.webp"
+    },
+    "kocaeli": {
+      "id": "kocaeli",
+      "name": "Coffeemania Next Kocaeli",
+      "address": "İzmit Merkez Cd. No:34, İzmit / Kocaeli",
+      "postalCode": "41000",
+      "email": "kocaeli@coffeemania.com.tr",
+      "phone": "+90 262 777 88 99",
+      "image": "/assets/photos/location_data/mp12.webp"
+    }
+  }
+}

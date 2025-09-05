@@ -1,0 +1,1928 @@
+[
+  {
+  "id": 1,
+  "category": "hot",
+  "title": "Next Hot",
+  "video": "https://coffeemania.com/wp-content/uploads/2024/02/hot.mp4", 
+  "description": "Her yudumda sıcaklığını ve lezzetini hissedeceğiniz lezzetler sunuyoruz. Tutkunuzu tatmin edecek keyifli lezzetler için buradayız. Keyif dolu anlar için Coffeemania'ya bekliyor!",
+  "items": [
+    {
+      "name": "Americano",
+      "image": "/assets/photos/menu_data/americano.webp",
+      "sizes": { "s": 3.5, "m": 4.5, "l": 5.5 },
+      "shortDescription": "Güçlü ve aromatik espresso, sıcak su ile hazırlanır",
+      "longDescription": "İtalyan espresso geleneğinden gelen bu klasik içecek, premium arabica kahve çekirdeklerinden hazırlanan güçlü espresso'nun sıcak su ile seyreltilmesi ile elde edilir. Temiz ve saf kahve tadını sevenler için ideal seçimdir.",
+      "prepTime": 3,
+      "caffeine": { "s": 95, "m": 150, "l": 225 },
+      "calories": { "s": 5, "m": 8, "l": 10 },
+      "rating": 4.6,
+      "popularity": 92,
+      "ingredients": [
+        "Premium arabica espresso",
+        "Sıcak su",
+        "İsteğe bağlı şeker"
+      ],
+      "allergens": [
+        "Şeker eklenirse diyabet hastaları dikkat etmelidir"
+      ],
+      "nutritionalInfo": {
+        "protein": "0.3g",
+        "carbs": "0g",
+        "fat": "0g",
+        "fiber": "0g"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Cafe mocha",
+      "image": "/assets/photos/menu_data/cafe-mocha.webp",
+      "sizes": { "s": 4.0, "m": 5.0, "l": 6.0 },
+      "shortDescription": "Espresso, süt ve çikolata karışımından hazırlanan lezzetli içecek",
+      "longDescription": "Kahve ve çikolatanın mükemmel uyumu. Premium espresso, kremli buharlanmış süt ve yüksek kaliteli kakao ile hazırlanır. Üstüne köpüklü süt ve çikolata tozu eklenir.",
+      "prepTime": 5,
+      "caffeine": { "s": 85, "m": 120, "l": 160 },
+      "calories": { "s": 180, "m": 250, "l": 320 },
+      "rating": 4.8,
+      "popularity": 88,
+      "ingredients": [
+        "Espresso",
+        "Süt (tam yağlı)",
+        "Çikolata şurubu",
+        "Kakao tozu",
+        "Köpüklü süt",
+        "Şanti krem (isteğe bağlı)"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Laktoza duyarlılığı olanlar dikkat etmeli",
+        "Kakao alerjisi olanlar tüketmemeli"
+      ],
+      "nutritionalInfo": {
+        "protein": "8g",
+        "carbs": "28g",
+        "fat": "6g",
+        "fiber": "2g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "Cappuccino",
+      "image": "/assets/photos/menu_data/capucino.webp",
+      "sizes": { "s": 3.8, "m": 4.8, "l": 5.8 },
+      "shortDescription": "Espresso ve köpüklü sütten hazırlanan klasik İtalyan içeceği",
+      "longDescription": "Gerçek İtalyan cappuccino tarifi üzerine hazırlanır. Güçlü espresso üzerine kremli buharlanmış süt ve kalın köpük katı eklenir. Üstüne tarçın tozu serpilir.",
+      "prepTime": 4,
+      "caffeine": { "s": 75, "m": 110, "l": 150 },
+      "calories": { "s": 120, "m": 160, "l": 200 },
+      "rating": 4.7,
+      "popularity": 95,
+      "ingredients": [
+        "Espresso",
+        "Tam yağlı süt",
+        "Köpük süt",
+        "Tarçın tozu"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Laktoz intoleransı olanlar dikkat etmeli"
+      ],
+      "nutritionalInfo": {
+        "protein": "6g",
+        "carbs": "12g",
+        "fat": "4g",
+        "fiber": "0g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "Chai tea latte",
+      "image": "/assets/photos/menu_data/chai-tai-latte.webp",
+      "sizes": { "s": 4.2, "m": 5.2, "l": 6.2 },
+      "shortDescription": "Geleneksel Hint baharatlı çayı süt ile karıştırılır",
+      "longDescription": "Siyah çay tabanlı hazırlanan, tarçın, hil, zencefil, karanfil ve diğer baharatlarla lezzetlendirilen geleneksel Hint içeceği. Kremli süt ile karıştırılarak aromatik ve ısıtıcı bir tat yaratır.",
+      "prepTime": 6,
+      "caffeine": { "s": 40, "m": 60, "l": 80 },
+      "calories": { "s": 190, "m": 240, "l": 300 },
+      "rating": 4.5,
+      "popularity": 82,
+      "ingredients": [
+        "Siyah çay",
+        "Süt",
+        "Tarçın",
+        "Hil",
+        "Zencefil",
+        "Karanfil",
+        "Karabiber",
+        "Şeker veya bal"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Bal kullanıldığında arı ürünleri",
+        "Baharat alerjisi olanlar dikkat etmeli"
+      ],
+      "nutritionalInfo": {
+        "protein": "8g",
+        "carbs": "32g",
+        "fat": "6g",
+        "fiber": "1g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "Cookie caramel",
+      "image": "/assets/photos/menu_data/cookie-caramel.webp",
+      "sizes": { "s": 4.5, "m": 5.5, "l": 6.5 },
+      "shortDescription": "Karamel ve bisküvi tadlı tatlı ve kremli kahve",
+      "longDescription": "Ev yapımı karamel şurubu ve çıtırdayan bisküvi parçalarıyla zenginleştirilmiş lezzetli latte. Tatlı tadını sevenler için mükemmel seçim.",
+      "prepTime": 5,
+      "caffeine": { "s": 70, "m": 105, "l": 140 },
+      "calories": { "s": 280, "m": 350, "l": 420 },
+      "rating": 4.6,
+      "popularity": 76,
+      "ingredients": [
+        "Espresso",
+        "Süt",
+        "Karamel şurubu",
+        "Bisküvi parçaları",
+        "Şanti krem",
+        "Karamel sos"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Glüten (bisküvi)",
+        "Yumurta (bisküvide olabilir)",
+        "Tereyağı"
+      ],
+      "nutritionalInfo": {
+        "protein": "9g",
+        "carbs": "45g",
+        "fat": "12g",
+        "fiber": "1g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Cortado",
+      "image": "/assets/photos/menu_data/cortado.webp",
+      "sizes": { "s": 3.7, "m": 4.7, "l": 5.7 },
+      "shortDescription": "İspanyol kökenli, espresso ve süt ürünü eşit oranda",
+      "longDescription": "İspanya'dan gelen bu klasik içecek, güçlü espresso ile az miktarda sıcak süt karıştırılarak hazırlanır. Cappuccino'dan daha güçlü, latte'den daha az süt ile.",
+      "prepTime": 3,
+      "caffeine": { "s": 85, "m": 125, "l": 165 },
+      "calories": { "s": 90, "m": 120, "l": 150 },
+      "rating": 4.4,
+      "popularity": 68,
+      "ingredients": [
+        "Espresso",
+        "Az miktarda sıcak süt",
+        "İnce köpük"
+      ],
+      "allergens": [
+        "Süt ürünleri"
+      ],
+      "nutritionalInfo": {
+        "protein": "4g",
+        "carbs": "6g",
+        "fat": "3g",
+        "fiber": "0g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "Pumpkin spice latte",
+      "image": "/assets/photos/menu_data/pumpkin-spice.webp",
+      "sizes": { "s": 4.6, "m": 5.6, "l": 6.6 },
+      "shortDescription": "Sonbahar baharatları ve balkabağı püresi ile hazırlanan mevsimlik içecek",
+      "longDescription": "Sonbaharın en sevilen tadı! Taze balkabağı püresi, tarçın, muskat ve zencefil baharatları ile hazırlanan kremli latte. Mevsimlik özel içecek.",
+      "prepTime": 6,
+      "caffeine": { "s": 75, "m": 110, "l": 145 },
+      "calories": { "s": 220, "m": 280, "l": 340 },
+      "rating": 4.9,
+      "popularity": 91,
+      "seasonal": true,
+      "ingredients": [
+        "Espresso",
+        "Balkabağı püresi",
+        "Süt",
+        "Tarçın",
+        "Muskat",
+        "Zencefil",
+        "Şanti krem",
+        "Balkabağı tohumu (süs için)"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Tohum alerjisi (balkabağı tohumu)",
+        "Baharat hassasiyeti olanlar dikkat etmeli"
+      ],
+      "nutritionalInfo": {
+        "protein": "10g",
+        "carbs": "38g",
+        "fat": "8g",
+        "fiber": "3g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "Espresso macchiato",
+      "image": "/assets/photos/menu_data/espresso.png",
+      "sizes": { "s": 3.0, "m": 4.0, "l": 5.0 },
+      "shortDescription": "Güçlü espresso üzerine az miktarda köpüklü süt",
+      "longDescription": "İtalyanca 'lekeli' anlamını veren bu klasik içecek, güçlü espresso üzerine sadece bir kaşık köpük süt eklenir. Espresso sevenler için ideal.",
+      "prepTime": 2,
+      "caffeine": { "s": 75, "m": 150, "l": 225 },
+      "calories": { "s": 15, "m": 20, "l": 25 },
+      "rating": 4.3,
+      "popularity": 72,
+      "ingredients": [
+        "Espresso",
+        "Az miktarda köpük süt"
+      ],
+      "allergens": [
+        "Süt ürünleri (az miktarda)"
+      ],
+      "nutritionalInfo": {
+        "protein": "1g",
+        "carbs": "2g",
+        "fat": "0.5g",
+        "fiber": "0g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "Flat white",
+      "image": "/assets/photos/menu_data/fv.webp",
+      "sizes": { "s": 4.0, "m": 5.0, "l": 6.0 },
+      "shortDescription": "Avustralya usulü güçlü espresso mikro köpük süt ile",
+      "longDescription": "Avustralya ve Yeni Zelanda'dan gelen bu içecek, çift espresso ile mikro köpüklü süt karıştırılarak hazırlanır. Cappuccino'dan daha güçlü kahve tadı.",
+      "prepTime": 4,
+      "caffeine": { "s": 130, "m": 180, "l": 230 },
+      "calories": { "s": 110, "m": 150, "l": 190 },
+      "rating": 4.5,
+      "popularity": 78,
+      "ingredients": [
+        "Çift espresso",
+        "Mikro köpük süt",
+        "Çok az köpük"
+      ],
+      "allergens": [
+        "Süt ürünleri"
+      ],
+      "nutritionalInfo": {
+        "protein": "6g",
+        "carbs": "9g",
+        "fat": "4g",
+        "fiber": "0g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "White mocha",
+      "image": "/assets/photos/menu_data/wm.jpg",
+      "sizes": { "s": 4.5, "m": 5.5, "l": 6.5 },
+      "shortDescription": "Beyaz çikolata ve espresso karışımı",
+      "longDescription": "Premium beyaz çikolata şurubu, espresso ve buharlanmış süt ile hazırlanan kremli ve tatlı içecek. Çikolata sevenler için lüks seçim.",
+      "prepTime": 5,
+      "caffeine": { "s": 75, "m": 110, "l": 145 },
+      "calories": { "s": 260, "m": 320, "l": 380 },
+      "rating": 4.7,
+      "popularity": 85,
+      "ingredients": [
+        "Espresso",
+        "Beyaz çikolata şurubu",
+        "Süt",
+        "Şanti krem",
+        "Beyaz çikolata parçaları"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Soya (çikolatada olabilir)",
+        "Glüten (bazı çikolatalarda)",
+        "Fındık (çikolata üretiminde)"
+      ],
+      "nutritionalInfo": {
+        "protein": "9g",
+        "carbs": "42g",
+        "fat": "10g",
+        "fiber": "1g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Hot chocolate",
+      "image": "/assets/photos/menu_data/hotcc.webp",
+      "sizes": { "s": 3.9, "m": 4.9, "l": 5.9 },
+      "shortDescription": "Klasik sıcak çikolata süt ile",
+      "longDescription": "Premium kakao ve çikolata şurubu ile hazırlanan klasik sıcak çikolata. Şanti krem ve marshmallow ile servis edilir. Kahve sevmeyenler için ideal.",
+      "prepTime": 4,
+      "caffeine": { "s": 5, "m": 8, "l": 12 },
+      "calories": { "s": 240, "m": 300, "l": 360 },
+      "rating": 4.8,
+      "popularity": 89,
+      "ingredients": [
+        "Premium kakao tozu",
+        "Çikolata şurubu",
+        "Süt",
+        "Şanti krem",
+        "Marshmallow",
+        "Çikolata parçaları"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Soya (çikolatada)",
+        "Jelatin (marshmallow'da)",
+        "Glüten (bazı çikolatalarda olabilir)"
+      ],
+      "nutritionalInfo": {
+        "protein": "8g",
+        "carbs": "38g",
+        "fat": "9g",
+        "fiber": "3g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Ristretto",
+      "image": "/assets/photos/menu_data/ris.webp",
+      "sizes": { "s": 2.8, "m": 3.8, "l": 4.8 },
+      "shortDescription": "Espresso'dan daha kısa çekilen ve daha güçlü kahve",
+      "longDescription": "İtalyanca 'sınırlı' anlamını veren ristretto, espresso'dan daha az su ve daha kısa sürede hazırlanır. Daha konsantre ve güçlü kahve tadı sunar.",
+      "prepTime": 2,
+      "caffeine": { "s": 90, "m": 135, "l": 180 },
+      "calories": { "s": 3, "m": 5, "l": 7 },
+      "rating": 4.2,
+      "popularity": 65,
+      "ingredients": [
+        "Premium arabica espresso (az su ile)"
+      ],
+      "allergens": [
+        "Alerjeni yoktur (temiz kahve)"
+      ],
+      "nutritionalInfo": {
+        "protein": "0.2g",
+        "carbs": "0g",
+        "fat": "0g",
+        "fiber": "0g"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    }
+  ]}
+,
+{
+  "id": 2,
+  "category": "cold",
+  "video": "https://coffeemania.com/wp-content/uploads/2024/02/cold.mp4",
+  "title": "Cool & Refreshing", 
+  "description": "Coffeemania'da serin bir mola için özel lezzetleri keşfedin! Sizi bu ferahlatıcı lezzet yolculuğuna davet ediyoruz!",
+  "items": [
+    {
+      "name": "Latte",
+      "image": "/assets/photos/menu_data/latte.webp",
+      "sizes": { "s": 4.0, "m": 5.0, "l": 6.0 },
+      "shortDescription": "Klasik soğuk latte - espresso ve soğuk süt",
+      "longDescription": "Güçlü espresso buzlu süt ile karıştırılır ve buz üzerinde servis edilir. Kremli doku ve mükemmel kahve-süt dengesi sunar.",
+      "prepTime": 4,
+      "caffeine": { "s": 75, "m": 110, "l": 145 },
+      "calories": { "s": 130, "m": 170, "l": 210 },
+      "rating": 4.6,
+      "popularity": 91,
+      "ingredients": [
+        "Espresso",
+        "Soğuk süt",
+        "Buz",
+        "İsteğe bağlı şeker şurubu"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Laktoz intoleransı olanlar alternatif süt isteyebilir"
+      ],
+      "nutritionalInfo": {
+        "protein": "8g",
+        "carbs": "12g",
+        "fat": "5g",
+        "fiber": "0g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "Mocha",
+      "image": "/assets/photos/menu_data/mocha.webp",
+      "sizes": { "s": 4.3, "m": 5.3, "l": 6.3 },
+      "shortDescription": "Soğuk çikolata-kahve karışımı",
+      "longDescription": "Espresso, çikolata şurubu ve soğuk süt mükemmel uyumda birleştirilir. Üstüne şanti krem ve çikolata tozu eklenir.",
+      "prepTime": 5,
+      "caffeine": { "s": 80, "m": 115, "l": 150 },
+      "calories": { "s": 200, "m": 260, "l": 320 },
+      "rating": 4.7,
+      "popularity": 86,
+      "ingredients": [
+        "Espresso",
+        "Çikolata şurubu",
+        "Soğuk süt",
+        "Buz",
+        "Şanti krem",
+        "Kakao tozu"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Soya (çikolatada olabilir)",
+        "Kakao alerjisi olanlar dikkat etmeli"
+      ],
+      "nutritionalInfo": {
+        "protein": "9g",
+        "carbs": "32g",
+        "fat": "7g",
+        "fiber": "2g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "Sütlü filtre kahve",
+      "image": "/assets/photos/menu_data/sutlu-filtre-kahve.webp",
+      "sizes": { "s": 3.6, "m": 4.6, "l": 5.6 },
+      "shortDescription": "El ile demlenen filtre kahvesi süt ile",
+      "longDescription": "V60 yöntemiyle hazırlanan taze öğütülmüş kahve çekirdekleri, soğuk süt ile karıştırılır. Saf kahve tadı isteyenler için ideal.",
+      "prepTime": 6,
+      "caffeine": { "s": 85, "m": 125, "l": 165 },
+      "calories": { "s": 95, "m": 130, "l": 165 },
+      "rating": 4.4,
+      "popularity": 73,
+      "ingredients": [
+        "Filtre kahvesi",
+        "Soğuk süt",
+        "Buz"
+      ],
+      "allergens": [
+        "Süt ürünleri"
+      ],
+      "nutritionalInfo": {
+        "protein": "5g",
+        "carbs": "8g",
+        "fat": "3g",
+        "fiber": "0g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "Toffee nut latte",
+      "image": "/assets/photos/menu_data/toffeenut.webp",
+      "sizes": { "s": 4.7, "m": 5.7, "l": 6.7 },
+      "shortDescription": "Toffee ve fındık aromalı kremli soğuk latte",
+      "longDescription": "Espresso, toffee şurubu, fındık aroması ve süt karışımından hazırlanan lüks tat. Tatlı ve ceviz aromalı.",
+      "prepTime": 5,
+      "caffeine": { "s": 75, "m": 110, "l": 145 },
+      "calories": { "s": 280, "m": 350, "l": 420 },
+      "rating": 4.8,
+      "popularity": 82,
+      "ingredients": [
+        "Espresso",
+        "Toffee şurubu",
+        "Fındık aroması",
+        "Soğuk süt",
+        "Buz",
+        "Şanti krem"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Fındık ve diğer ceviz türleri",
+        "Tereyağı (toffee'de)"
+      ],
+      "nutritionalInfo": {
+        "protein": "8g",
+        "carbs": "45g",
+        "fat": "12g",
+        "fiber": "1g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "Cold brew",
+      "image": "/assets/photos/menu_data/cold-brew.webp",
+      "sizes": { "s": 4.8, "m": 5.8, "l": 6.8 },
+      "shortDescription": "12 saat soğuk suda demlenen kahve",
+      "longDescription": "Özel öğütülmüş kahve çekirdekleri 12-16 saat soğuk suda demlenir. Yumuşak, tatlı ve az asitli kahve sunar.",
+      "prepTime": 2,
+      "caffeine": { "s": 150, "m": 200, "l": 250 },
+      "calories": { "s": 5, "m": 8, "l": 10 },
+      "rating": 4.5,
+      "popularity": 79,
+      "ingredients": [
+        "Soğuk demleme için öğütülmüş kahve",
+        "Filtrelenmiş su",
+        "Buz"
+      ],
+      "allergens": [
+        "Alerjeni yoktur (temiz kahve)"
+      ],
+      "nutritionalInfo": {
+        "protein": "0.3g",
+        "carbs": "0g",
+        "fat": "0g",
+        "fiber": "0g"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Ice caramel macchiato",
+      "image": "/assets/photos/menu_data/icedc.jpg",
+      "sizes": { "s": 4.2, "m": 5.2, "l": 6.2 },
+      "shortDescription": "Karamel soslu soğuk macchiato",
+      "longDescription": "Vanilya aromalı süt üzerine espresso ve ev yapımı karamel sosu eklenir. Katmanlı görünümü ile göz alıcıdır.",
+      "prepTime": 4,
+      "caffeine": { "s": 75, "m": 110, "l": 145 },
+      "calories": { "s": 250, "m": 320, "l": 390 },
+      "rating": 4.9,
+      "popularity": 94,
+      "ingredients": [
+        "Espresso",
+        "Vanilya aromalı süt",
+        "Karamel şurubu",
+        "Karamel sosu",
+        "Buz"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Tereyağı (karamelde)",
+        "Vanilya ekstraktında alkol olabilir"
+      ],
+      "nutritionalInfo": {
+        "protein": "8g",
+        "carbs": "42g",
+        "fat": "9g",
+        "fiber": "0g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    },
+    {
+      "name": "Ice white mocha",
+      "image": "/assets/photos/menu_data/icedc2.jpg",
+      "sizes": { "s": 4.6, "m": 5.6, "l": 6.6 },
+      "shortDescription": "Soğuk beyaz çikolata mocha",
+      "longDescription": "Premium beyaz çikolata şurubu, espresso ve soğuk süt karışımı. Lüks ve kremli tat deneyimi sunar.",
+      "prepTime": 5,
+      "caffeine": { "s": 75, "m": 110, "l": 145 },
+      "calories": { "s": 270, "m": 340, "l": 410 },
+      "rating": 4.7,
+      "popularity": 88,
+      "ingredients": [
+        "Espresso",
+        "Beyaz çikolata şurubu",
+        "Soğuk süt",
+        "Buz",
+        "Şanti krem",
+        "Beyaz çikolata parçaları"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Soya (çikolatada olabilir)",
+        "Fındık (çikolata üretiminde)",
+        "Glüten (bazı çikolatalarda)"
+      ],
+      "nutritionalInfo": {
+        "protein": "9g",
+        "carbs": "45g",
+        "fat": "11g",
+        "fiber": "1g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Java chip frappuccino",
+      "image": "/assets/photos/menu_data/jav.webp",
+      "sizes": { "s": 5.0, "m": 6.0, "l": 7.0 },
+      "shortDescription": "Çikolata chipli buzlu kahve karışımı",
+      "longDescription": "Espresso, süt, çikolata chipleri ve buz blender ile karıştırılır. Milkshake gibi kremli dokuda buzlu içecek.",
+      "prepTime": 6,
+      "caffeine": { "s": 85, "m": 120, "l": 155 },
+      "calories": { "s": 320, "m": 420, "l": 520 },
+      "rating": 4.8,
+      "popularity": 89,
+      "ingredients": [
+        "Espresso",
+        "Süt",
+        "Çikolata chipleri",
+        "Çikolata şurubu",
+        "Buz",
+        "Şanti krem",
+        "Çikolata sosu"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Soya (çikolatada)",
+        "Glüten (chiplerde olabilir)",
+        "Fındık (çikolata üretiminde)"
+      ],
+      "nutritionalInfo": {
+        "protein": "10g",
+        "carbs": "58g",
+        "fat": "15g",
+        "fiber": "3g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Strawberry açai",
+      "image": "/assets/photos/menu_data/strwb.webp",
+      "sizes": { "s": 4.5, "m": 5.5, "l": 6.5 },
+      "shortDescription": "Çilek ve açai meyvesi karışımı",
+      "longDescription": "Taze çilek, açai meyve ekstraktı ve doğal meyve suları ile hazırlanan sağlıklı ve ferahlatıcı içecek. Antioksidanlarla zengin.",
+      "prepTime": 4,
+      "caffeine": { "s": 0, "m": 0, "l": 0 },
+      "calories": { "s": 120, "m": 160, "l": 200 },
+      "rating": 4.6,
+      "popularity": 85,
+      "ingredients": [
+        "Taze çilek",
+        "Açai meyve ekstraktı",
+        "Doğal meyve suları",
+        "Buz",
+        "Agave şurubu",
+        "Su"
+      ],
+      "allergens": [
+        "Meyve alerjisi olanlar dikkat etmeli",
+        "Doğal şekerler (diyabetliler için)"
+      ],
+      "nutritionalInfo": {
+        "protein": "1g",
+        "carbs": "28g",
+        "fat": "0g",
+        "fiber": "4g"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Matcha ice latte",
+      "image": "/assets/photos/menu_data/macha.jpg",
+      "sizes": { "s": 4.8, "m": 5.8, "l": 6.8 },
+      "shortDescription": "Japon matcha çayı soğuk süt ile",
+      "longDescription": "Premium ceremonial grade matcha tozu soğuk süt ile karıştırılır. Antioksidanlarla zengin ve doğal tatlılık sunar.",
+      "prepTime": 5,
+      "caffeine": { "s": 70, "m": 100, "l": 130 },
+      "calories": { "s": 140, "m": 180, "l": 220 },
+      "rating": 4.5,
+      "popularity": 76,
+      "ingredients": [
+        "Ceremonial grade matcha tozu",
+        "Soğuk süt",
+        "Doğal şeker veya agave",
+        "Buz"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Çay alerjisi (nadir durumlarda)"
+      ],
+      "nutritionalInfo": {
+        "protein": "6g",
+        "carbs": "18g",
+        "fat": "4g",
+        "fiber": "1g"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false
+    }
+   ]},
+{
+  "id": 3,
+  "category": "cocktails",
+  "video": "https://coffeemania.com/wp-content/uploads/2024/02/coctail.mp4",
+  "title": "Fresh Cocktails",
+  "description": "Next Cocktails, içecek deneyiminizi baştan sona değiştirmek için tasarlandı. Her bir kokteyl, en kaliteli malzemelerle ve ustalarımızın dokunuşuyla hazırlanıyor.",
+  "items": [
+    {
+      "name": "Mix berry frozen",
+      "image": "/assets/photos/menu_data/mix-berry-frozen.webp",
+      "price": 5.5,
+      "shortDescription": "Karışık meyveler ve buzla hazırlanan smoothie",
+      "longDescription": "Çilek, böğürtlen, karadut ve ahududu karışımı buzla blender edilerek hazırlanır. Vitamin ve antioksidanlarla dolu ferahlatıcı içecek.",
+      "prepTime": 4,
+      "caffeine": 0,
+      "calories": 180,
+      "rating": 4.7,
+      "popularity": 88,
+      "ingredients": [
+        "Dondurulmuş çilek",
+        "Dondurulmuş böğürtlen", 
+        "Dondurulmuş karadut",
+        "Dondurulmuş ahududu",
+        "Doğal elma suyu",
+        "Agave şurubu",
+        "Buz"
+      ],
+      "allergens": [
+        "Meyve alerjisi olanlar dikkat etmeli",
+        "Doğal fruktoz (diyabetliler için)"
+      ],
+      "nutritionalInfo": {
+        "protein": "2g",
+        "carbs": "42g",
+        "fat": "0.5g",
+        "fiber": "8g",
+        "vitaminC": "120% günlük ihtiyaç"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Purple lemon",
+      "image": "/assets/photos/menu_data/purple-lemon.webp", 
+      "price": 4.5,
+      "shortDescription": "Mor renkli limon ve lavanta karışımı",
+      "longDescription": "Taze sıkılmış limon suyu, lavanta şurubu ve karadut ekstraktı ile hazırlanan eşsiz tat deneyimi. Rahatlatıcı etkiye sahiptir.",
+      "prepTime": 3,
+      "caffeine": 0,
+      "calories": 95,
+      "rating": 4.4,
+      "popularity": 72,
+      "ingredients": [
+        "Taze limon suyu",
+        "Lavanta şurubu",
+        "Karadut ekstraktı",
+        "Soda",
+        "Buz",
+        "Taze lavanta (süs)"
+      ],
+      "allergens": [
+        "Sitrus alerjisi olanlar dikkat etmeli",
+        "Lavanta hassasiyeti (nadir)"
+      ],
+      "nutritionalInfo": {
+        "protein": "0g",
+        "carbs": "24g",
+        "fat": "0g",
+        "fiber": "1g",
+        "vitaminC": "45% günlük ihtiyaç"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Limonata",
+      "image": "/assets/photos/menu_data/limonata.webp",
+      "price": 4.0,
+      "shortDescription": "Klasik taze limonat",
+      "longDescription": "Taze sıkılmış limon suyu, doğal şeker ve filtrelenmiş su ile hazırlanan klasik limonat. Nane yaprakları ile ferahlatıcı tat.",
+      "prepTime": 2,
+      "caffeine": 0,
+      "calories": 85,
+      "rating": 4.5,
+      "popularity": 91,
+      "ingredients": [
+        "Taze limon suyu",
+        "Filtrelenmiş su",
+        "Doğal kamış şekeri",
+        "Taze nane yaprakları",
+        "Buz",
+        "Limon dilimleri"
+      ],
+      "allergens": [
+        "Sitrus alerjisi olanlar dikkat etmeli"
+      ],
+      "nutritionalInfo": {
+        "protein": "0g",
+        "carbs": "22g",
+        "fat": "0g",
+        "fiber": "0g",
+        "vitaminC": "50% günlük ihtiyaç"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Hibiscus mint tea",
+      "image": "/assets/photos/menu_data/hibiscus-mint-tea.webp",
+      "price": 4.8,
+      "shortDescription": "Hibiskus çiçeği ve nane çayı karışımı",
+      "longDescription": "Kurutulmuş hibiskus çiçekleri ve taze nane yaprakları ile demlenen çay. Doğal şeker ve limon ile lezzetlendirilir. Antioksidan ve vitamin C açısından zengindir.",
+      "prepTime": 5,
+      "caffeine": 0,
+      "calories": 45,
+      "rating": 4.6,
+      "popularity": 78,
+      "ingredients": [
+        "Kurutulmuş hibiskus çiçekleri",
+        "Taze nane yaprakları",
+        "Bal veya agave şurubu",
+        "Limon suyu",
+        "Filtrelenmiş su",
+        "Buz"
+      ],
+      "allergens": [
+        "Bal kullanılırsa arı ürünleri",
+        "Bitki çayı alerjisi (nadir)"
+      ],
+      "nutritionalInfo": {
+        "protein": "0g",
+        "carbs": "11g",
+        "fat": "0g",
+        "fiber": "0g",
+        "vitaminC": "25% günlük ihtiyaç"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Pina colada",
+      "image": "/assets/photos/menu_data/pinaa.webp",
+      "price": 6.0,
+      "shortDescription": "Ananas ve hindistancevizi karışımı klasik tropik içecek",
+      "longDescription": "Taze ananas suyu, hindistancevizi sütü ve hindistancevizi kreması buzla karıştırılır. Tropik cennet tadını yaşayın. Alkollü olmayan versiyon.",
+      "prepTime": 5,
+      "caffeine": 0,
+      "calories": 240,
+      "rating": 4.8,
+      "popularity": 89,
+      "ingredients": [
+        "Taze ananas suyu",
+        "Hindistancevizi sütü",
+        "Hindistancevizi kreması",
+        "Beyaz şeker şurubu",
+        "Buz",
+        "Ananas parçaları",
+        "Hindistancevizi rendesi (süs)"
+      ],
+      "allergens": [
+        "Hindistancevizi (ceviz alerjisi)",
+        "Tropik meyve alerjisi"
+      ],
+      "nutritionalInfo": {
+        "protein": "3g",
+        "carbs": "35g",
+        "fat": "12g",
+        "fiber": "4g",
+        "vitaminC": "80% günlük ihtiyaç"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Mojito",
+      "image": "/assets/photos/menu_data/mojito.jpg",
+      "price": 5.5,
+      "shortDescription": "Klasik nane ve limon karışımı (alkollü olmayan)",
+      "longDescription": "Taze nane yaprakları, limon suyu ve soda ile hazırlanan klasik mojito'nun alkollü olmayan versiyonu. Ferahlatıcı ve canlandırıcı.",
+      "prepTime": 4,
+      "caffeine": 0,
+      "calories": 65,
+      "rating": 4.7,
+      "popularity": 92,
+      "ingredients": [
+        "Taze nane yaprakları",
+        "Taze limon suyu",
+        "Beyaz şeker şurubu",
+        "Soda",
+        "Buz",
+        "Limon dilimleri"
+      ],
+      "allergens": [
+        "Sitrus alerjisi olanlar dikkat etmeli"
+      ],
+      "nutritionalInfo": {
+        "protein": "0g",
+        "carbs": "16g",
+        "fat": "0g",
+        "fiber": "1g",
+        "vitaminC": "30% günlük ihtiyaç"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Aperol spritz",
+      "image": "/assets/photos/menu_data/aper.jpg",
+      "price": 7.0,
+      "shortDescription": "İtalyan tarzında portakal ve bitki ekstraktlı içecek",
+      "longDescription": "Portakal ekstraktı, bitki karışımı ve soda ile hazırlanan İtalyan tarzında aperitif. Acı-tatlı tat dengesi ve ferahlatıcı etki.",
+      "prepTime": 3,
+      "caffeine": 0,
+      "calories": 125,
+      "rating": 4.5,
+      "popularity": 75,
+      "ingredients": [
+        "Portakal ekstraktı",
+        "Bitki karışımı şurubu",
+        "Soda",
+        "Buz",
+        "Portakal dilimleri",
+        "Zeytin (süs)"
+      ],
+      "allergens": [
+        "Sitrus alerjisi",
+        "Bitki ekstraktları (belirli bitkilere hassaslık)"
+      ],
+      "nutritionalInfo": {
+        "protein": "0g",
+        "carbs": "18g",
+        "fat": "0g",
+        "fiber": "1g",
+        "vitaminC": "60% günlük ihtiyaç"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Frozen margarita",
+      "image": "/assets/photos/menu_data/Frozen1.jpg",
+      "price": 6.5,
+      "shortDescription": "Limon ve misket limonu tadlı buzlu içecek (alkollü olmayan)",
+      "longDescription": "Taze limon suyu, misket limonu aroması ve buz karışımından hazırlanan klasik margarita'nın alkollü olmayan versiyonu. Tuz kenarı ile servis edilir.",
+      "prepTime": 5,
+      "caffeine": 0,
+      "calories": 155,
+      "rating": 4.6,
+      "popularity": 83,
+      "ingredients": [
+        "Taze limon suyu",
+        "Misket limonu aroması",
+        "Agave şurubu",
+        "Buz",
+        "Deniz tuzu (kenar için)",
+        "Limon dilimi"
+      ],
+      "allergens": [
+        "Sitrus alerjisi"
+      ],
+      "nutritionalInfo": {
+        "protein": "0g",
+        "carbs": "39g",
+        "fat": "0g",
+        "fiber": "1g",
+        "vitaminC": "45% günlük ihtiyaç"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Blue lagoon",
+      "image": "/assets/photos/menu_data/Bluewebp.webp",
+      "price": 5.8,
+      "shortDescription": "Mavi renkli tropik meyve karışımı",
+      "longDescription": "Hindistancevizi suyu, ananas suyu ve doğal mavi renk vericiler ile hazırlanan tropik içecek. Güzel mavi rengi ve taze tadı.",
+      "prepTime": 4,
+      "caffeine": 0,
+      "calories": 135,
+      "rating": 4.4,
+      "popularity": 79,
+      "ingredients": [
+        "Hindistancevizi suyu",
+        "Ananas suyu",
+        "Doğal mavi spirulina ekstraktı",
+        "Agave şurubu",
+        "Buz",
+        "Ananas ve hindistancevizi parçaları"
+      ],
+      "allergens": [
+        "Hindistancevizi alerjisi",
+        "Tropik meyve alerjisi",
+        "Spirulina (alg ekstraktı)"
+      ],
+      "nutritionalInfo": {
+        "protein": "2g",
+        "carbs": "28g",
+        "fat": "2g",
+        "fiber": "2g",
+        "vitaminC": "70% günlük ihtiyaç"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    }
+     ]}
+  ,
+{
+  "id": 4,
+  "category": "desserts",
+  "video": "https://coffeemania.com/wp-content/uploads/2024/03/cf01sc21.mp4",
+  "title": "Tatlı Anlar",
+  "description": "Tatlı deneyiminizi baştan sona değiştirmek için özenle hazırlandı. Her bir ısırık, lezzet yolculuğunuzu bir adım daha ileriye taşıyor.",
+  "items": [
+    {
+      "name": "Smoothie bowl",
+      "image": "/assets/photos/menu_data/smoothie-bowl.webp",
+      "price": 6.5,
+      "shortDescription": "Meyve smoothiesi üzerinde çeşitli toppingler",
+      "longDescription": "Açai, muz ve çilek smoothiesi üzerinde granola, taze meyveler, ceviz ve chia tohumları. Sağlıklı ve doyurucu kahvaltı seçimi.",
+      "prepTime": 8,
+      "caffeine": 0,
+      "calories": 320,
+      "rating": 4.8,
+      "popularity": 89,
+      "ingredients": [
+        "Açai püresi",
+        "Dondurulmuş muz",
+        "Çilek",
+        "Hindistancevizi sütü",
+        "Granola",
+        "Taze böğürtlen",
+        "Chia tohumları",
+        "Badem parçaları",
+        "Bal",
+        "Hindistancevizi kırıntıları"
+      ],
+      "allergens": [
+        "Sert kabuklu meyveler (badem)",
+        "Arı ürünleri (bal)",
+        "Hindistancevizi",
+        "Olabilir ki glüten (granolada)",
+        "Tohum alerjisi (chia)"
+      ],
+      "nutritionalInfo": {
+        "protein": "8g",
+        "carbs": "52g",
+        "fat": "12g",
+        "fiber": "15g",
+        "omega3": "Yüksek"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": true
+    },
+    {
+      "name": "Karaorman pastası",
+      "image": "/assets/photos/menu_data/tatli-2-1.webp",
+      "price": 7.0,
+      "shortDescription": "Çikolatalı bisküvi, kirazlı ve kremli klasik pasta",
+      "longDescription": "Kakaolu bisküvi, ekşi kiraz, şanti krem ve dark çikolata parçaları ile hazırlanan Alman kökenli klasik tatlı. Çikolata sevenler için ideal.",
+      "prepTime": 3,
+      "caffeine": 15,
+      "calories": 450,
+      "rating": 4.9,
+      "popularity": 96,
+      "ingredients": [
+        "Çikolata bisküvisi",
+        "Şanti kremi",
+        "Ekşi kiraz",
+        "Dark çikolata",
+        "Tereyağı",
+        "Yumurta",
+        "Un",
+        "Şeker",
+        "Kakao tozu",
+        "Kirschwasser (kiraz likörü - çok az)"
+      ],
+      "allergens": [
+        "Glüten (un)",
+        "Süt ürünleri",
+        "Yumurta",
+        "Tereyağı",
+        "Olabilir ki çok az alkol",
+        "Soya (çikolatada)"
+      ],
+      "nutritionalInfo": {
+        "protein": "6g",
+        "carbs": "45g",
+        "fat": "28g",
+        "fiber": "4g",
+        "şeker": "38g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Magnolia",
+      "image": "/assets/photos/menu_data/magnolia.webp",
+      "price": 5.5,
+      "shortDescription": "Kremli ve hafif vanilyalı tatlı kupası",
+      "longDescription": "İtalyan geleneği üzere hazırlanan kremli tatlı. Mascarpone peyniri, vanilya ve az şeker ile hazırlanır. Hafif ve lezzetli.",
+      "prepTime": 5,
+      "caffeine": 0,
+      "calories": 280,
+      "rating": 4.6,
+      "popularity": 82,
+      "ingredients": [
+        "Mascarpone peyniri",
+        "Şanti kremi",
+        "Vanilya özü",
+        "Pudra şekeri",
+        "Yumurta beyazı",
+        "Jelatin",
+        "Bisküvi parçaları"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Yumurta",
+        "Glüten (bisküvi)",
+        "Jelatin (hayvan kökenli)"
+      ],
+      "nutritionalInfo": {
+        "protein": "5g",
+        "carbs": "25g",
+        "fat": "22g",
+        "fiber": "0g",
+        "kalsiyum": "15% günlük ihtiyaç"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Merengeli limonlu cheesecake",
+      "image": "/assets/photos/menu_data/tatli-4-1.webp",
+      "price": 6.8,
+      "shortDescription": "Limon aromalı cheesecake üzerinde yakılmış mereng",
+      "longDescription": "Bisküvi tabanı üzerinde kremli limon cheesecake ve üstünde karamelize edilmiş mereng. Tatlı ve ekşi tatların mükemmel uyumu.",
+      "prepTime": 4,
+      "caffeine": 0,
+      "calories": 380,
+      "rating": 4.7,
+      "popularity": 85,
+      "ingredients": [
+        "Krem peynir",
+        "Taze limon suyu",
+        "Limon kabuğu",
+        "Yumurta",
+        "Şeker",
+        "Digestive bisküvi",
+        "Tereyağı",
+        "Mereng (yumurta beyazı + şeker)"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Yumurta",
+        "Glüten (bisküvi)",
+        "Tereyağı"
+      ],
+      "nutritionalInfo": {
+        "protein": "8g",
+        "carbs": "35g",
+        "fat": "24g",
+        "fiber": "1g",
+        "vitaminC": "25% günlük ihtiyaç"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Sütlü rulo kruvasan",
+      "image": "/assets/photos/menu_data/milky-roll-kruvasan.webp",
+      "price": 4.5,
+      "shortDescription": "Süt kreması ile doldurulmuş kruvasan",
+      "longDescription": "Çıtır kruvasan hamuru içerisinde ev yapımı süt kreması. Sabah kahvesi ile mükemmel uyum oluşturur.",
+      "prepTime": 3,
+      "caffeine": 0,
+      "calories": 320,
+      "rating": 4.5,
+      "popularity": 78,
+      "ingredients": [
+        "Kruvasan hamuru",
+        "Süt",
+        "Yumurta sarısı",
+        "Şeker",
+        "Un",
+        "Tereyağı",
+        "Vanilya",
+        "Pudra şekeri (üstünde)"
+      ],
+      "allergens": [
+        "Glüten (un)",
+        "Süt ürünleri",
+        "Yumurta",
+        "Tereyağı"
+      ],
+      "nutritionalInfo": {
+        "protein": "7g",
+        "carbs": "38g",
+        "fat": "18g",
+        "fiber": "2g",
+        "kalsiyum": "12% günlük ihtiyaç"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Düz kruvasan",
+      "image": "/assets/photos/menu_data/flat-kruvasan.webp",
+      "price": 4.2,
+      "shortDescription": "Sade kruvasan, çıtır ve tereyağlı",
+      "longDescription": "Klasik Fransız kruvasan tarifi üzere hazırlanır. Katmanlı hamur ve tereyağı ile mükemmel doku ve lezzet.",
+      "prepTime": 2,
+      "caffeine": 0,
+      "calories": 280,
+      "rating": 4.4,
+      "popularity": 75,
+      "ingredients": [
+        "Un",
+        "Tereyağı",
+        "Süt",
+        "Maya",
+        "Şeker",
+        "Tuz",
+        "Yumurta (üstüne sürülen)"
+      ],
+      "allergens": [
+        "Glüten (un)",
+        "Süt ürünleri",
+        "Tereyağı",
+        "Yumurta"
+      ],
+      "nutritionalInfo": {
+        "protein": "6g",
+        "carbs": "32g",
+        "fat": "16g",
+        "fiber": "2g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Dubai topları",
+      "image": "/assets/photos/menu_data/dubai-balls.webp",
+      "price": 5.0,
+      "shortDescription": "Çikolatala kaplı fıstık ve hurma topları",
+      "longDescription": "Taze hurma, fıstık ve kakao tozu karışımından hazırlanan toplar dark çikolata ile kaplanır. Şekersiz ve doğal tatlılık.",
+      "prepTime": 4,
+      "caffeine": 8,
+      "calories": 220,
+      "rating": 4.6,
+      "popularity": 81,
+      "ingredients": [
+        "Taze hurma",
+        "Fıstık",
+        "Kakao tozu",
+        "Dark çikolata",
+        "Hindistancevizi yağı",
+        "Vanilya özü",
+        "Deniz tuzu (az)"
+      ],
+      "allergens": [
+        "Sert kabuklu meyveler (fıstık)",
+        "Olabilir ki soya (çikolatada)",
+        "Hindistancevizi"
+      ],
+      "nutritionalInfo": {
+        "protein": "6g",
+        "carbs": "28g",
+        "fat": "12g",
+        "fiber": "6g",
+        "doğalŞeker": "24g"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Kurabiye",
+      "image": "/assets/photos/menu_data/cookie.webp",
+      "price": 2.8,
+      "shortDescription": "Klasik çikolatalı kurabiye",
+      "longDescription": "Ev yapımı çikolata parçalı kurabiye. Çıtır kenar ve yumuşak merkez ile mükemmel doku.",
+      "prepTime": 2,
+      "caffeine": 5,
+      "calories": 180,
+      "rating": 4.3,
+      "popularity": 88,
+      "ingredients": [
+        "Un",
+        "Tereyağı",
+        "Esmer şeker",
+        "Beyaz şeker",
+        "Yumurta",
+        "Vanilya",
+        "Çikolata parçaları",
+        "Kabartma tozu",
+        "Tuz"
+      ],
+      "allergens": [
+        "Glüten (un)",
+        "Süt ürünleri",
+        "Yumurta",
+        "Soya (çikolatada olabilir)"
+      ],
+      "nutritionalInfo": {
+        "protein": "3g",
+        "carbs": "24g",
+        "fat": "8g",
+        "fiber": "1g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Browni",
+      "image": "/assets/photos/menu_data/browniee.jpg",
+      "price": 4.5,
+      "shortDescription": "Kalın ve çikolatalı nemli browni",
+      "longDescription": "Dark çikolata ve kakao tozu ile hazırlanan yoğun ve kremli browni. Çikolata sevenler için cennet.",
+      "prepTime": 3,
+      "caffeine": 25,
+      "calories": 420,
+      "rating": 4.8,
+      "popularity": 92,
+      "ingredients": [
+        "Dark çikolata",
+        "Tereyağı",
+        "Şeker",
+        "Yumurta",
+        "Un",
+        "Kakao tozu",
+        "Vanilya",
+        "Tuz",
+        "Çikolata parçaları"
+      ],
+      "allergens": [
+        "Glüten (un)",
+        "Süt ürünleri",
+        "Yumurta",
+        "Soya (çikolatada olabilir)"
+      ],
+      "nutritionalInfo": {
+        "protein": "6g",
+        "carbs": "48g",
+        "fat": "22g",
+        "fiber": "4g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Tiramisu",
+      "image": "/assets/photos/menu_data/Tiramis.jpg",
+      "price": 6.0,
+      "shortDescription": "İtalyan klasik kahveli tatlı",
+      "longDescription": "Kahve ile ıslatılmış savoiardi bisküvileri, mascarpone kremi ve kakao tozu ile hazırlanan İtalyan klasik tatlısı.",
+      "prepTime": 5,
+      "caffeine": 35,
+      "calories": 380,
+      "rating": 4.9,
+      "popularity": 94,
+      "ingredients": [
+        "Savoiardi bisküvileri",
+        "Espresso kahvesi",
+        "Mascarpone peyniri",
+        "Yumurta sarısı",
+        "Şeker",
+        "Şanti kremi",
+        "Kakao tozu",
+        "Marsala şarabı (az)"
+      ],
+      "allergens": [
+        "Glüten (bisküvi)",
+        "Süt ürünleri",
+        "Yumurta",
+        "Alkol (az miktarda)"
+      ],
+      "nutritionalInfo": {
+        "protein": "8g",
+        "carbs": "32g",
+        "fat": "25g",
+        "fiber": "2g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Churros",
+      "image": "/assets/photos/menu_data/churros.jpg",
+      "price": 5.2,
+      "shortDescription": "İspanyol tarzında kızartılmış hamur, şeker ve tarçın ile",
+      "longDescription": "Geleneksel İspanyol tatlısı. Çıtır hamur şeker ve tarçın karışımı ile kaplanır. Çikolata sosu ile servis edilir.",
+      "prepTime": 6,
+      "caffeine": 0,
+      "calories": 290,
+      "rating": 4.7,
+      "popularity": 86,
+      "ingredients": [
+        "Un",
+        "Su",
+        "Tereyağı",
+        "Yumurta",
+        "Şeker",
+        "Tarçın",
+        "Tuz",
+        "Çikolata sosu",
+        "Kızartma yağı"
+      ],
+      "allergens": [
+        "Glüten (un)",
+        "Yumurta",
+        "Süt ürünleri (çikolata sosunda)"
+      ],
+      "nutritionalInfo": {
+        "protein": "5g",
+        "carbs": "35g",
+        "fat": "15g",
+        "fiber": "2g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Sufle",
+      "image": "/assets/photos/menu_data/Sfl.jpg",
+      "price": 6.5,
+      "shortDescription": "Hafif ve havadar çikolata suflesi",
+      "longDescription": "Sıcak çikolata suflesi - merkezi sıvı çikolata ile. Sıcak servis edilir ve içi akıcı çikolata ile doludur.",
+      "prepTime": 12,
+      "caffeine": 30,
+      "calories": 350,
+      "rating": 4.8,
+      "popularity": 79,
+      "ingredients": [
+        "Dark çikolata",
+        "Tereyağı",
+        "Yumurta sarısı",
+        "Yumurta beyazı",
+        "Şeker",
+        "Un (az)",
+        "Vanilya",
+        "Pudra şekeri (süs)"
+      ],
+      "allergens": [
+        "Süt ürünleri",
+        "Yumurta",
+        "Glüten (az miktarda)",
+        "Soya (çikolatada olabilir)"
+      ],
+      "nutritionalInfo": {
+        "protein": "8g",
+        "carbs": "28g",
+        "fat": "22g",
+        "fiber": "3g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Waffle",
+      "image": "/assets/photos/menu_data/üfl.webp",
+      "price": 7.2,
+      "shortDescription": "Çıtır waffle çeşitli soslarla",
+      "longDescription": "Ev yapımı waffle üzerinde taze meyveler, şanti krem, çikolata sosu ve fındık parçaları. Sosları seçebilirsiniz.",
+      "prepTime": 8,
+      "caffeine": 0,
+      "calories": 450,
+      "rating": 4.6,
+      "popularity": 87,
+      "ingredients": [
+        "Un",
+        "Süt",
+        "Yumurta",
+        "Tereyağı",
+        "Şeker",
+        "Kabartma tozu",
+        "Vanilya",
+        "Şanti krem",
+        "Taze meyveler",
+        "Çikolata sosu",
+        "Fındık parçaları",
+        "Bal"
+      ],
+      "allergens": [
+        "Glüten (un)",
+        "Süt ürünleri",
+        "Yumurta",
+        "Sert kabuklu meyveler (fındık)",
+        "Arı ürünleri (bal)"
+      ],
+      "nutritionalInfo": {
+        "protein": "12g",
+        "carbs": "55g",
+        "fat": "18g",
+        "fiber": "3g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    }  ]}
+  ,
+{
+  "id": 5,
+  "category": "appetizers",
+  "video": "https://coffeemania.com/wp-content/uploads/2024/03/cf01sc.mp4",
+  "title": "Next Appetizers",
+  "description": "Next Aperatifler, mükemmel anlarınıza eşlik edecek özel lezzetlerle dolu! Keşfedin ve lezzet katmaya başlayın...",
+  "items": [
+    {
+      "name": "Guacamole sandviç",
+      "image": "/assets/photos/menu_data/guacomale.webp",
+      "price": 5.2,
+      "shortDescription": "Avokado kreması ve taze sebzelerle sandviç",
+      "longDescription": "Taze avokado kreması, domates, soğan, nane ve limon suyu ile hazırlanan sağlıklı sandviç. Tam tahıl ekmeği ile servis edilir.",
+      "prepTime": 5,
+      "caffeine": 0,
+      "calories": 320,
+      "rating": 4.6,
+      "popularity": 85,
+      "ingredients": [
+        "Taze avokado",
+        "Tam tahıl ekmeği",
+        "Domates",
+        "Kırmızı soğan",
+        "Nane yaprakları",
+        "Limon suyu",
+        "Zeytinyağı",
+        "Deniz tuzu",
+        "Karabiber"
+      ],
+      "allergens": [
+        "Glüten (ekmek)",
+        "Avokado alerjisi (nadir)"
+      ],
+      "nutritionalInfo": {
+        "protein": "8g",
+        "carbs": "35g",
+        "fat": "18g",
+        "fiber": "12g",
+        "vitaminK": "35% günlük ihtiyaç"
+      },
+      "vegan": true,
+      "glutenFree": false,
+      "dairyFree": true
+    },
+    {
+      "name": "Hindi füme sandviç",
+      "image": "/assets/photos/menu_data/hindi-fume.webp",
+      "price": 5.8,
+      "shortDescription": "Füme hindi eti, sebze ve soslu sandviç",
+      "longDescription": "Füme edilmiş hindi eti, taze salata yaprakları, domates ve özel mayonez sosu ile hazırlanan protein açısından zengin sandviç.",
+      "prepTime": 4,
+      "caffeine": 0,
+      "calories": 380,
+      "rating": 4.7,
+      "popularity": 88,
+      "ingredients": [
+        "Füme hindi eti",
+        "Beyaz ekmek",
+        "Salata yaprakları",
+        "Domates dilimleri",
+        "Salatalık",
+        "Mayonez",
+        "Dijon hardal",
+        "Karabiber"
+      ],
+      "allergens": [
+        "Glüten (ekmek)",
+        "Yumurta (mayonezde)",
+        "Hardal",
+        "Olabilir ki soya (mayonezde)"
+      ],
+      "nutritionalInfo": {
+        "protein": "25g",
+        "carbs": "32g",
+        "fat": "12g",
+        "fiber": "4g",
+        "demir": "15% günlük ihtiyaç"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": true
+    },
+    {
+      "name": "Bol peynirli sandviç",
+      "image": "/assets/photos/menu_data/bol-peynirli.webp",
+      "price": 5.0,
+      "shortDescription": "Çeşitli peynir türleri ile kızartılmış sandviç",
+      "longDescription": "Cheddar, mozzarella ve kaşar karışımı tereyağında kızartılmış sandviç. Erimiş peynir sevenler için ideal.",
+      "prepTime": 6,
+      "caffeine": 0,
+      "calories": 420,
+      "rating": 4.5,
+      "popularity": 91,
+      "ingredients": [
+        "Beyaz ekmek",
+        "Cheddar peyniri",
+        "Mozzarella",
+        "Kaşar",
+        "Tereyağı",
+        "İsteğe bağlı domates"
+      ],
+      "allergens": [
+        "Glüten (ekmek)",
+        "Süt ürünleri (peynir)",
+        "Tereyağı"
+      ],
+      "nutritionalInfo": {
+        "protein": "18g",
+        "carbs": "28g",
+        "fat": "26g",
+        "fiber": "2g",
+        "kalsiyum": "45% günlük ihtiyaç"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Kahvaltı sandviç",
+      "image": "/assets/photos/menu_data/kahvalti-sandvic.webp",
+      "price": 6.0,
+      "shortDescription": "Yumurta, peynir ve sebzelerle kahvaltı sandviçi",
+      "longDescription": "Çırpılmış yumurta, peynir, domates ve salata yaprakları ile hazırlanan doyurucu kahvaltı sandviçi. Sabah kahvesi ile mükemmel.",
+      "prepTime": 7,
+      "caffeine": 0,
+      "calories": 390,
+      "rating": 4.8,
+      "popularity": 93,
+      "ingredients": [
+        "Tam tahıl ekmeği",
+        "Yumurta",
+        "Beyaz peynir",
+        "Domates",
+        "Salata",
+        "Tereyağı",
+        "Tuz",
+        "Karabiber"
+      ],
+      "allergens": [
+        "Glüten (ekmek)",
+        "Yumurta",
+        "Süt ürünleri (peynir)",
+        "Tereyağı"
+      ],
+      "nutritionalInfo": {
+        "protein": "20g",
+        "carbs": "35g",
+        "fat": "18g",
+        "fiber": "6g",
+        "vitamin D": "20% günlük ihtiyaç"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Ton balıklı sandviç",
+      "image": "/assets/photos/menu_data/ton-balik.webp",
+      "price": 6.5,
+      "shortDescription": "Ton balığı, sebze ve mayonezli sandviç",
+      "longDescription": "Konserve ton balığı, mayonez, salatalık, soğan ve salata yaprakları ile hazırlanan protein açısından zengin sandviç.",
+      "prepTime": 5,
+      "caffeine": 0,
+      "calories": 350,
+      "rating": 4.4,
+      "popularity": 82,
+      "ingredients": [
+        "Ton balığı (konserve)",
+        "Beyaz ekmek",
+        "Mayonez",
+        "Salatalık",
+        "Soğan",
+        "Salata yaprakları",
+        "Limon suyu",
+        "Karabiber"
+      ],
+      "allergens": [
+        "Glüten (ekmek)",
+        "Balık (ton)",
+        "Yumurta (mayonez)",
+        "Olabilir ki soya (mayonezde)"
+      ],
+      "nutritionalInfo": {
+        "protein": "22g",
+        "carbs": "30g",
+        "fat": "11g",
+        "fiber": "3g",
+        "omega3": "Yüksek"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": true
+    },
+    {
+      "name": "Tavuk wrap",
+      "image": "/assets/photos/menu_data/wrap.jpg",
+      "price": 5.9,
+      "shortDescription": "Kızartılmış tavuk eti ve sebzelerle wrap",
+      "longDescription": "Tortilla ekmeğinde kızartılmış tavuk eti, sebzeler ve özel sos ile hazırlanan sarma sandviç.",
+      "prepTime": 6,
+      "caffeine": 0,
+      "calories": 410,
+      "rating": 4.6,
+      "popularity": 89,
+      "ingredients": [
+        "Tortilla ekmeği",
+        "Tavuk göğsü",
+        "Salata",
+        "Domates",
+        "Salatalık",
+        "Soğan",
+        "Ranch sos",
+        "Zeytinyağı",
+        "Baharatlar"
+      ],
+      "allergens": [
+        "Glüten (tortilla)",
+        "Süt ürünleri (sosta olabilir)",
+        "Yumurta (sosta olabilir)"
+      ],
+      "nutritionalInfo": {
+        "protein": "28g",
+        "carbs": "38g",
+        "fat": "14g",
+        "fiber": "5g",
+        "niasin": "30% günlük ihtiyaç"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Falafel tabağı",
+      "image": "/assets/photos/menu_data/fa.jpg",
+      "price": 6.2,
+      "shortDescription": "Nohut köftesi, humus ve sebzeler",
+      "longDescription": "Ev yapımı falafel topları, humus, salata, domates ve tahin sosu ile servis edilen Ortadoğu mutfağı.",
+      "prepTime": 8,
+      "caffeine": 0,
+      "calories": 380,
+      "rating": 4.7,
+      "popularity": 78,
+      "ingredients": [
+        "Nohut",
+        "Soğan",
+        "Sarımsak",
+        "Maydanoz",
+        "Kişniş",
+        "Kimyon",
+        "Humus",
+        "Tahin sos",
+        "Salata",
+        "Domates",
+        "Salatalık"
+      ],
+      "allergens": [
+        "Susam (tahin)",
+        "Olabilir ki iz miktarda ceviz",
+        "Baklagil bitkilerine alerjisi olanlar"
+      ],
+      "nutritionalInfo": {
+        "protein": "15g",
+        "carbs": "45g",
+        "fat": "16g",
+        "fiber": "12g",
+        "folat": "25% günlük ihtiyaç"
+      },
+      "vegan": true,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Patates kızartması",
+      "image": "/assets/photos/menu_data/pat.jpg",
+      "price": 3.5,
+      "shortDescription": "Çıtır kızartılmış patates",
+      "longDescription": "Taze patates dilimleri mükemmel kızartılır ve deniz tuzu ile lezzetlendirilir. Ketçap ve mayonez ile servis edilir.",
+      "prepTime": 8,
+      "caffeine": 0,
+      "calories": 320,
+      "rating": 4.3,
+      "popularity": 95,
+      "ingredients": [
+        "Taze patates",
+        "Bitkisel yağ (kızartma için)",
+        "Deniz tuzu",
+        "Ketçap",
+        "Mayonez"
+      ],
+      "allergens": [
+        "Yumurta (mayonezde)",
+        "Soya (mayonezde olabilir)"
+      ],
+      "nutritionalInfo": {
+        "protein": "4g",
+        "carbs": "42g",
+        "fat": "15g",
+        "fiber": "4g",
+        "potasyum": "20% günlük ihtiyaç"
+      },
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": true
+    },
+    {
+      "name": "Soğan halkası",
+      "image": "/assets/photos/menu_data/sogann.jpg",
+      "price": 3.8,
+      "shortDescription": "Çıtır kızartılmış soğan halkaları",
+      "longDescription": "Büyük soğan halkaları özel hamura batırılır ve kızartılır. Ranch sosu ile servis edilir.",
+      "prepTime": 10,
+      "caffeine": 0,
+      "calories": 280,
+      "rating": 4.2,
+      "popularity": 84,
+      "ingredients": [
+        "Büyük soğan",
+        "Un",
+        "Süt",
+        "Yumurta",
+        "Galeta unu",
+        "Baharatlar",
+        "Kızartma yağı",
+        "Ranch sos"
+      ],
+      "allergens": [
+        "Glüten (un)",
+        "Süt ürünleri",
+        "Yumurta"
+      ],
+      "nutritionalInfo": {
+        "protein": "6g",
+        "carbs": "35g",
+        "fat": "12g",
+        "fiber": "3g"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    },
+    {
+      "name": "Nachos",
+      "image": "/assets/photos/menu_data/nachos.jpg",
+      "price": 4.9,
+      "shortDescription": "Mısır cipsi peynir ve salsa ile",
+      "longDescription": "Çıtır tortilla cipsleri üzerinde eritilmiş peynir, salsa, guacamole ve ekşi krema. Paylaşmak için ideal.",
+      "prepTime": 7,
+      "caffeine": 0,
+      "calories": 450,
+      "rating": 4.5,
+      "popularity": 87,
+      "ingredients": [
+        "Tortilla cipsleri",
+        "Cheddar peyniri",
+        "Jalapeño biber",
+        "Domates",
+        "Soğan",
+        "Avokado",
+        "Ekşi krema",
+        "Salsa",
+        "Lime"
+      ],
+      "allergens": [
+        "Mısır",
+        "Süt ürünleri (peynir)",
+        "Olabilir ki glüten (cipslerde)"
+      ],
+      "nutritionalInfo": {
+        "protein": "12g",
+        "carbs": "48g",
+        "fat": "22g",
+        "fiber": "6g",
+        "kalsiyum": "25% günlük ihtiyaç"
+      },
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false
+    }
+  ]
+}
+]
